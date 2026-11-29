@@ -137,3 +137,4 @@
 - 2026-11-21 21:29:20: Reviewed FastAPI architecture
 - 2026-11-25 00:25:40: Studied ESP32 communication protocols
 - 2026-11-27 23:56:06: Documented deployment workflow
+- 2026-11-29 13:01:28: Explored ROS2 concepts

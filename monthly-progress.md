@@ -138,3 +138,4 @@
 - 2026-11-25 00:25:40: Studied ESP32 communication protocols
 - 2026-11-27 23:56:06: Documented deployment workflow
 - 2026-11-29 13:01:28: Explored ROS2 concepts
+- 2026-11-30 20:55:41: Learned Docker networking concepts

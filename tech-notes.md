@@ -115,3 +115,4 @@
 - 2026-11-17 12:51:48: Researched YOLO model optimization
 - 2026-11-24 02:46:45: Learned Docker networking concepts
 - 2026-11-24 14:38:19: Researched YOLO model optimization
+- 2026-12-04 10:08:21: Studied ESP32 communication protocols

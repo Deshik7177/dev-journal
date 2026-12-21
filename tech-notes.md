@@ -122,3 +122,4 @@
 - 2026-12-16 15:09:23: Explored AWS deployment methods
 - 2026-12-20 04:05:38: Updated robotics research notes
 - 2026-12-20 14:09:06: Updated robotics research notes
+- 2026-12-21 04:38:12: Learned Docker networking concepts
